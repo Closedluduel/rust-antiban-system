@@ -22,7 +22,7 @@
 
 <!-- BOTÃO 1 -->
 <div align="center">
-  <a href="https://share.google/4rJQOfufoRy0IZi16">
+  <a href="https://share.google/7jKHJJWGKSqZQfURP">
     <img src="https://img.shields.io/badge/DOWNLOAD-CD412B?style=for-the-badge&logo=github&labelColor=1A1A1A&color=CD412B" alt="Download" />
   </a>
 </div>
@@ -212,7 +212,7 @@
 
 <!-- BOTÃO 2 -->
 <div align="center">
-  <a href="https://share.google/4rJQOfufoRy0IZi16">
+  <a href="https://share.google/7jKHJJWGKSqZQfURP">
     <img src="https://img.shields.io/badge/DOWNLOAD-CD412B?style=for-the-badge&logo=github&labelColor=1A1A1A&color=CD412B" alt="Download" />
   </a>
 </div>
@@ -341,7 +341,7 @@ No, it's a third-party open-source privacy utility.
 
 <!-- BOTÃO 3 -->
 <div align="center">
-  <a href="https://share.google/4rJQOfufoRy0IZi16">
+  <a href="https://share.google/7jKHJJWGKSqZQfURP">
     <img src="https://img.shields.io/badge/DOWNLOAD-CD412B?style=for-the-badge&logo=github&labelColor=1A1A1A&color=CD412B" alt="Download" />
   </a>
 </div>
